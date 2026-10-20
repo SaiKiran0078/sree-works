@@ -1,0 +1,53 @@
+/* Shared Sree Works brand tokens and accessible interaction defaults. */
+:root {
+  color-scheme: light;
+  --sree-forest: #123c35;
+  --sree-green: #247a63;
+  --sree-sage: #eaf1e9;
+  --sree-ivory: #f6f7f1;
+  --sree-gold: #e5b567;
+  --sree-ink: #172b28;
+  --sree-border: #d8e4de;
+}
+:where(button, a, input, textarea, select):focus-visible {
+  outline: 3px solid rgba(36, 122, 99, .35);
+  outline-offset: 2px;
+}
+
+
+/* Shared site chrome used on product, cart, wishlist and checkout pages */
+.sw-site-header { background: linear-gradient(110deg,#073b30,#075a45); color:#fff; padding:10px clamp(14px,2.2vw,36px); }
+.sw-header-inner { max-width:1480px; margin:auto; display:flex; align-items:center; gap:18px; min-height:44px; }
+.sw-brand { flex:0 0 auto; color:#fff; font-weight:800; font-size:clamp(1.15rem,2vw,1.55rem); letter-spacing:-.045em; text-decoration:none; }
+.sw-brand span { color:#efbd55; }
+.sw-search { display:flex; flex:1; min-width:130px; background:#fff; border:1px solid #dce7df; border-radius:10px; overflow:hidden; }
+.sw-search input { flex:1; min-width:0; border:0!important; padding:10px 13px; color:#18342d; outline:none; }
+.sw-search button { border:0; padding:0 18px; background:#e9b84e; color:#173b30; font-weight:800; cursor:pointer; }
+.sw-header-links { display:flex; align-items:center; gap:14px; white-space:nowrap; }
+.sw-header-links a { color:#fff; text-decoration:none; font-weight:700; font-size:.92rem; }
+.sw-count { display:inline-flex; align-items:center; justify-content:center; min-width:20px; height:20px; margin-left:3px; padding:0 5px; border-radius:99px; background:#fff; color:#123c35; font-size:.75rem; }
+.sw-nav { display:flex; justify-content:center; gap:clamp(18px,3.5vw,48px); padding:12px; background:#fff; border-bottom:1px solid #e6ece5; }
+.sw-nav a { color:#1c2b29; text-decoration:none; font-size:.88rem; font-weight:700; }
+.sw-nav a:hover { color:#18785c; }
+.sw-promo { display:flex; align-items:center; justify-content:center; gap:14px; min-height:34px; padding:7px 14px; background:#eaf1e9; color:#244f43; font-size:.84rem; font-weight:700; text-align:center; }
+.sw-promo-close { border:0; background:transparent; color:inherit; font-size:1.25rem; cursor:pointer; line-height:1; }
+.sw-page-shell { max-width:1420px; margin:26px auto 60px; padding:0 clamp(14px,2.4vw,36px); }
+.sw-page-title { display:flex; align-items:center; justify-content:space-between; gap:16px; margin:8px 0 20px; }
+.sw-page-title h1 { margin:0; font-size:clamp(1.5rem,2.5vw,2rem); color:#123c35; letter-spacing:-.035em; }
+.sw-page-subtitle { margin:.35rem 0 0; color:#66736d; font-size:.92rem; }
+.sw-back-link { display:inline-flex; align-items:center; gap:7px; border:1px solid #d5e2d8; border-radius:10px; padding:9px 14px; text-decoration:none; color:#123c35; font-weight:700; background:#fff; }
+.sw-service-strip { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:22px; }
+.sw-service { background:#fff; border:1px solid #e5ece5; border-radius:13px; padding:15px; display:flex; align-items:center; gap:10px; color:#214d40; font-size:.85rem; box-shadow:0 6px 20px rgba(18,60,53,.04); }
+.sw-service b { display:block; color:#123c35; }
+@media(max-width:760px) {
+ .sw-header-inner { flex-wrap:wrap; gap:10px; }
+ .sw-brand { margin-right:auto; }
+ .sw-search { order:3; flex-basis:100%; }
+ .sw-header-links { gap:10px; }
+ .sw-header-links a { font-size:.8rem; }
+ .sw-nav { gap:14px; flex-wrap:wrap; }
+ .sw-nav a { font-size:.8rem; }
+ .sw-promo { font-size:.75rem; }
+ .sw-service-strip { grid-template-columns:1fr; }
+ .sw-page-title { align-items:flex-start; flex-direction:column; }
+}

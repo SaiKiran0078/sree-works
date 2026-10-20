@@ -1,0 +1,125 @@
+
+/* Shared visual refresh for commerce pages while retaining their existing functionality. */
+body { color:#172b28; background:#f6f7f1!important; }
+.sw-page-shell { max-width:1420px; margin:24px auto 48px; }
+.product-container,.product-wrapper,.product-detail,.product-layout { border-radius:18px; }
+.product-actions { flex-wrap:wrap; }
+button, .btn-add, .btn-secondary, .continue-btn, .checkout-btn { transition:transform .18s ease,filter .18s ease,box-shadow .18s ease; }
+button:hover, .btn-add:hover, .btn-secondary:hover, .continue-btn:hover, .checkout-btn:hover { filter:brightness(1.04); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid rgba(36,122,99,.35); outline-offset:2px; }
+@media(max-width:760px) {
+  .product-container,.product-wrapper,.product-detail,.product-layout { grid-template-columns:1fr!important; }
+  .product-container { padding:18px!important; }
+  .product-actions button { flex:1 1 100%; }
+}
+
+
+/* Palette-only refresh for legacy product detail layouts: layout rules stay untouched. */
+:root {
+  --sw-forest: #073b30;
+  --sw-green: #087653;
+  --sw-sage: #eaf1e9;
+  --sw-ivory: #f7f7f0;
+  --sw-gold: #e9b84e;
+  --sw-ink: #152b27;
+  --sw-muted: #63716b;
+  --sw-border: #dfe8df;
+}
+body { background-color: #f7f7f0 !important; color: #152b27; }
+.product-info h1, .product-info h2, .product-info h3,
+.product-title, .price, .product-price, .back-btn {
+  color: #073b30 !important;
+}
+.back-btn, .btn-back, .quantity-btn {
+  border-color: #dfe8df !important;
+}
+button, .add-to-cart, .btn-add, .primary-btn, .buy-btn {
+  background-color: #087653;
+  border-color: #087653;
+}
+button:hover, .add-to-cart:hover, .btn-add:hover, .primary-btn:hover, .buy-btn:hover {
+  filter: brightness(1.06);
+}
+input, select, textarea {
+  accent-color: #087653;
+}
+.thumbs img.active, .thumbnail.active, .product-thumb.active {
+  border-color: #e9b84e !important;
+}
+
+
+/* Sree Works wishlist empty state — match the shared primary CTA buttons.
+   Kept scoped so cart, checkout, and product-page controls are unaffected. */
+.wishlist-empty {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  width: 100%;
+  min-height: 300px;
+  margin: 1.5rem auto 2rem;
+  padding: 2.5rem 1.5rem !important;
+  border: 1px solid #dce9df;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #fff 0%, #f5faf5 100%) !important;
+  box-shadow: 0 14px 32px rgba(7, 59, 48, .08);
+  text-align: center;
+}
+
+.wishlist-empty h2 {
+  margin: .15rem 0 !important;
+  color: #123c35 !important;
+}
+
+.wishlist-empty p {
+  max-width: 42rem;
+  margin: .15rem 0 .55rem !important;
+  line-height: 1.7;
+}
+
+.wishlist-empty .wishlist-explore-btn,
+.wishlist-empty a.wishlist-explore-btn:link,
+.wishlist-empty a.wishlist-explore-btn:visited {
+  box-sizing: border-box;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 48px;
+  margin: .45rem 0 .15rem !important;
+  padding: .85rem 1.55rem !important;
+  border: 1px solid transparent !important;
+  border-radius: 999px !important;
+  background: linear-gradient(110deg, #075b43 0%, #0c7855 62%, #d7b900 100%) !important;
+  color: #fff !important;
+  font: inherit;
+  font-weight: 800 !important;
+  line-height: 1.2;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(7, 59, 48, .16);
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+.wishlist-empty .wishlist-explore-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 0 12px 24px rgba(7, 59, 48, .22);
+}
+
+.wishlist-empty .wishlist-explore-btn:focus-visible {
+  outline: 3px solid #e5b567;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .wishlist-empty {
+    min-height: 260px;
+    padding: 2rem 1rem !important;
+  }
+  .wishlist-empty .wishlist-explore-btn {
+    max-width: 100%;
+  }
+}

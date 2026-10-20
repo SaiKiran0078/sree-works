@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wishlist – Sree Works</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =====================
+       THEME VARIABLES
+    ====================== */
+    :root{
+      --forest:#0b5d29;
+      --gold:#facc15;
+    }
+
+    body{
+      font-family:Poppins, Arial, sans-serif;
+      background:#fffef3;
+      margin:0;
+    }
+
+    /* =====================
+       HEADER / TITLE
+    ====================== */
+    h1{
+      padding:0 1.5rem;
+      color:var(--forest);
+      margin-top:0;
+    }
+
+    .top-bar{
+      padding:1rem 1.5rem;
+    }
+
+    /* =====================
+       BUTTONS
+    ====================== */
+    .btn-add{
+      background:linear-gradient(90deg,var(--forest),var(--gold));
+      color:#fff;
+      border:0;
+      border-radius:999px;
+      font-weight:800;
+      padding:.6rem 1.2rem;
+      cursor:pointer;
+      box-shadow:0 10px 24px rgba(0,0,0,.12);
+    }
+
+    .btn-secondary{
+      background:#fff;
+      border:1px solid #f0e6b0;
+      color:var(--forest);
+      border-radius:999px;
+      font-weight:700;
+      padding:.6rem 1.2rem;
+      cursor:pointer;
+    }
+    .back-btn{
+  background:linear-gradient(90deg,var(--forest),var(--gold));
+  color:#fff;
+  border:none;
+  border-radius:999px;
+  font-weight:800;
+  padding:.6rem 1.3rem;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+  transition:.25s ease;
+}
+
+.back-btn:hover{
+  opacity:.85;
+  transform:translateY(-2px);
+}
+
+
+    /* =====================
+       LAYOUT
+    ====================== */
+    .container{
+      max-width:1200px;
+      margin:0 auto;
+      padding:1.5rem;
+    }
+
+    .wishlist-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:2rem;
+    }
+
+    /* =====================
+       WISHLIST CARD
+    ====================== */
+    .wishlist-card{
+      background:#fff;
+      border-radius:18px;
+      box-shadow:0 20px 40px rgba(0,0,0,.08);
+      overflow:hidden;
+      transition:transform .3s;
+    }
+
+    .wishlist-card:hover{
+      transform:translateY(-6px);
+    }
+
+    .wishlist-card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .wishlist-card .info{
+      padding:1.2rem;
+      text-align:center;
+    }
+
+    .wishlist-card h3{
+      font-size:1.05rem;
+      margin:.4rem 0;
+    }
+
+    .wishlist-card p{
+      color:var(--forest);
+      font-weight:800;
+      margin:.4rem 0;
+    }
+
+    .wishlist-actions{
+      display:flex;
+      gap:.6rem;
+      justify-content:center;
+      margin-top:.8rem;
+    }
+
+    .empty{
+      text-align:center;
+      color:#555;
+      font-size:1.1rem;
+      margin-top:2rem;
+    }
+  
+
+/* Sree Works shared palette */
+:root {
+  --forest: #123c35 !important;
+  --emerald: #247a63;
+  --gold: #e5b567 !important;
+  --page-bg: #f6f7f1;
+  --border-soft: #d8e4de;
+}
+body {
+  background: var(--page-bg) !important;
+  color: #172b28;
+}
+h1, h2, .summary h2, .cart-info p, .summary-total {
+  color: #123c35 !important;
+}
+button, .continue-btn, .cart-back-btn, .back-btn, .btn-add, .checkout-btn {
+  background: linear-gradient(110deg, #123c35, #247a63) !important;
+  color: #fff !important;
+  box-shadow: 0 8px 20px rgba(18, 60, 53, .13);
+}
+button:hover, .continue-btn:hover, .cart-back-btn:hover, .back-btn:hover,
+.btn-add:hover, .checkout-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+.summary, .cart-item, .wishlist-card, .card, .empty {
+  background: #fff !important;
+  border: 1px solid #e1e9e2;
+  box-shadow: 0 12px 30px rgba(18, 60, 53, .07);
+}
+input, textarea, select {
+  border-color: #d8e4de !important;
+  background: #fff !important;
+}
+.remove-btn {
+  background: #fff0ed !important;
+  color: #a43e2d !important;
+}
+
+</style>
+<link rel="stylesheet" href="css/theme.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/commerce-pages.css">
+<link rel="stylesheet" href="css/product-page-polish.css">
+</head>
+
+<body>
+
+<header class="sw-site-header">
+  <div class="sw-header-inner">
+    <a class="sw-brand" href="index.html" aria-label="Sree Works home">Sree<span>Works</span></a>
+    <form class="sw-search" action="index.html#products" method="get" role="search">
+      <input name="q" aria-label="Search products" placeholder="Search eco products..." />
+      <button type="submit">Search</button>
+    </form>
+    <div class="sw-header-links">
+      <a href="wishlist.html">♡ Wishlist <span class="sw-count" data-count="wishlist">0</span></a>
+      <a href="cart.html">🛒 Cart <span class="sw-count" data-count="cart">0</span></a>
+    </div>
+  </div>
+</header>
+<nav class="sw-nav" aria-label="Main navigation">
+  <a href="index.html#products">Products</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#testimonials">Testimonials</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+<div class="sw-promo">🎉 Diwali Offer: Free shipping over £25 + 10% off code GREEN10 <button type="button" class="sw-promo-close" aria-label="Dismiss offer">×</button></div>
+
+
+  <!-- BACK BUTTON -->
+  <div class="top-bar">
+    <button onclick="history.back()" class="back-btn">
+    ← Back
+    </button>
+  </div>
+
+  <!-- TITLE -->
+  <h1>♡ Your Wishlist</h1>
+
+  <!-- CONTENT -->
+  <div class="container">
+    <div id="wishlistItems" class="wishlist-grid"></div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", syncHeaderCounts);
+  </script>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>
