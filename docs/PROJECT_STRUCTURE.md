@@ -1,8 +1,8 @@
 # Sree Works project structure
 
 - `index.html` — responsive storefront homepage with interactive three-slide hero.
-- `cart.html`, `wishlist.html`, `checkout.html` — shopping demo pages.
-- `products/` — twelve product detail pages with shared navigation and palette.
+- `html/cart.html`, `html/wishlist.html`, `html/checkout.html` — shopping demo pages.
+- `html/products/` — twelve product detail pages with shared navigation and palette.
 - `css/storefront.css` — homepage layout, carousel, product cards, and storefront theme.
 - `css/theme.css` — shared brand tokens and navigation/header styling.
 - `css/commerce-pages.css` — cross-page responsive and interaction styles.

@@ -64,13 +64,13 @@ function renderWishlist() {
 
   const list = getWishlist();
   if (list.length === 0) {
-    container.innerHTML = '<div class="empty wishlist-empty"><div style="font-size:2.4rem;line-height:1.1;color:#0b7657" aria-hidden="true">♡</div><h2>Your wishlist is empty</h2><p>Save your favourite eco products here and find them quickly later.</p><a class="wishlist-explore-btn" href="index.html#products">Explore products <span aria-hidden="true">→</span></a></div>';
+    container.innerHTML = '<div class="empty wishlist-empty"><div style="font-size:2.4rem;line-height:1.1;color:#0b7657" aria-hidden="true">♡</div><h2>Your wishlist is empty</h2><p>Save your favourite eco products here and find them quickly later.</p><a class="wishlist-explore-btn" href="../index.html#products">Explore products <span aria-hidden="true">→</span></a></div>';
     return;
   }
 
   container.innerHTML = list.map((item) => `
     <div class="wishlist-card">
-      <img src="${escapeHTML(item.image || "")}" alt="${escapeHTML(item.name || "Product")}" loading="lazy">
+      <img src="${escapeHTML((item.image || "").replace(/^images\//, "../images/"))}" alt="${escapeHTML(item.name || "Product")}" loading="lazy">
       <div class="info">
         <h3>${escapeHTML(item.name || "Product")}</h3>
         <p>£${(Number(item.price) || 0).toFixed(2)}</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Bagasse 9″ x 6” Compartment Takeaway Box (250) — Sree Works</title>
+<title>8oz Premium Chequer Ripple Paper Cups — Sree Works</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
@@ -51,7 +51,6 @@
   transform:translateY(-2px);
 }
 </style>
-
 <style>
 :root{
   --green:#0b5d29;
@@ -60,6 +59,8 @@
   --white:#fff;
   --gray:#6b7280;
 }
+
+/* GLOBAL */
 *{box-sizing:border-box;margin:0;padding:0;}
 body{
   font-family:'Poppins',sans-serif;
@@ -67,6 +68,8 @@ body{
   color:#1f2937;
   line-height:1.6;
 }
+
+/* PRODUCT BLOCK */
 .product-wrapper{
   max-width:1300px;margin:3rem auto;display:flex;flex-wrap:wrap;gap:2rem;
   background:#ffffffed;border-radius:22px;padding:2rem;
@@ -80,10 +83,13 @@ body{
   cursor:pointer;
 }
 .thumbs img.active{border-color:#facc15;transform:scale(1.05);}
+
 .product-info{flex:1 1 420px;}
 .product-info h1{font-size:2rem;color:var(--green);}
 .price{font-size:1.9rem;color:var(--green);font-weight:700;margin-bottom:.3rem;}
 small{color:var(--gray);}
+
+/* FORM FIELDS */
 label{display:block;margin-top:1.1rem;font-weight:600;color:var(--green);}
 select, input[type="number"]{
   width:100%;padding:.9rem;border-radius:12px;border:1px solid #e0e0e0;
@@ -91,6 +97,7 @@ select, input[type="number"]{
 }
 select:hover,input:hover{border-color:#d6cc7a;}
 select:focus,input:focus{border-color:var(--gold);outline:none;}
+
 .qty-wrap{display:flex;gap:.4rem;margin-top:.4rem;}
 .qty-btn{
   width:42px;height:42px;border-radius:10px;border:none;background:#efe8b7;
@@ -98,23 +105,27 @@ select:focus,input:focus{border-color:var(--gold);outline:none;}
 }
 .qty-btn:hover{background:#e8e199;}
 .qty-input{text-align:center;font-size:1rem;}
+
 .add-btn{
   background:linear-gradient(90deg,var(--green),var(--gold));
   border:none;border-radius:14px;padding:1rem;margin-top:1.3rem;
   width:100%;font-size:1rem;font-weight:700;color:#fff;
 }
 .add-btn:hover{opacity:.85;transform:translateY(-2px);}
+
+/* PRODUCT OVERVIEW */
 .highlights{
   max-width:1200px;margin:3rem auto;background:#fff8d6;padding:2rem;border-radius:18px;
 }
 .highlights h2{text-align:center;color:var(--green);margin-bottom:1rem;font-size:1.7rem;}
 .features{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:1rem;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;
 }
 .feature{
   background:#fff;border-radius:12px;padding:1rem;border-left:4px solid #facc15;
 }
+
+/* ABOUT */
 .about{
   max-width:1200px;margin:3rem auto;background:#fffdf3;padding:2rem;border-radius:18px;
   text-align:center;
@@ -128,6 +139,8 @@ select:focus,input:focus{border-color:var(--gold);outline:none;}
   background:#fff;border-radius:12px;padding:1rem;border:1px solid #ece6b2;
 }
 .about-card h3{color:#e0c500;margin-bottom:.4rem;}
+
+/* CONTACT */
 .contact{
   max-width:1200px;margin:3rem auto;background:#fff8d6;padding:2rem;border-radius:18px;
   text-align:center;
@@ -148,6 +161,8 @@ select:focus,input:focus{border-color:var(--gold);outline:none;}
 .map{
   width:100%;height:260px;border-radius:12px;border:1px solid #e8e3ba;
 }
+
+/* CONTACT FORM */
 .contact-form-box{
   background:#ffffff;border-radius:12px;padding:1.2rem;
   display:flex;flex-direction:column;gap:.9rem;
@@ -157,11 +172,16 @@ select:focus,input:focus{border-color:var(--gold);outline:none;}
   width:100%;padding:.8rem;border-radius:10px;border:1px solid #dedede;
   background:#fdfbf0;font-size:.95rem;
 }
+.contact-form-box input:focus,.contact-form-box textarea:focus{
+  border-color:var(--gold);outline:none;
+}
 .sendBtn{
   background:linear-gradient(90deg,var(--green),var(--gold));
   padding:.9rem;border:none;border-radius:12px;color:#fff;font-size:.95rem;
   font-weight:700;cursor:pointer;
 }
+.sendBtn:hover{opacity:.85;}
+
 footer.clean-footer{
   background:#ffffff;
   color:#1b5e20;
@@ -171,6 +191,7 @@ footer.clean-footer{
   border-top:1px solid #e6e6e6;
   box-shadow:none;
 }
+
 
 .toast{
   position:fixed;left:50%;bottom:20px;transform:translateX(-50%);
@@ -193,17 +214,17 @@ footer.clean-footer{
 }
 
 </style>
-<link rel="icon" type="image/svg+xml" href="../favicon.svg">
-<link rel="stylesheet" href="../css/theme.css">
-<link rel="stylesheet" href="../css/commerce-pages.css">
-<link rel="stylesheet" href="../css/product-page-polish.css">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="stylesheet" href="../../css/theme.css">
+<link rel="stylesheet" href="../../css/commerce-pages.css">
+<link rel="stylesheet" href="../../css/product-page-polish.css">
 </head>
 <body>
 
 <header class="sw-site-header">
   <div class="sw-header-inner">
-    <a class="sw-brand" href="../index.html" aria-label="Sree Works home">Sree<span>Works</span></a>
-    <form class="sw-search" action="../index.html#products" method="get" role="search">
+    <a class="sw-brand" href="../../index.html" aria-label="Sree Works home">Sree<span>Works</span></a>
+    <form class="sw-search" action="../../index.html#products" method="get" role="search">
       <input name="q" aria-label="Search products" placeholder="Search eco products..." />
       <button type="submit">Search</button>
     </form>
@@ -214,10 +235,10 @@ footer.clean-footer{
   </div>
 </header>
 <nav class="sw-nav" aria-label="Main navigation">
-  <a href="../index.html#products">Products</a>
-  <a href="../index.html#about">About</a>
-  <a href="../index.html#testimonials">Testimonials</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="../../index.html#products">Products</a>
+  <a href="../../index.html#about">About</a>
+  <a href="../../index.html#testimonials">Testimonials</a>
+  <a href="../../index.html#contact">Contact</a>
 </nav>
 <div class="sw-promo">🎉 Diwali Offer: Free shipping over £25 + 10% off code GREEN10 <button type="button" class="sw-promo-close" aria-label="Dismiss offer">×</button></div>
 
@@ -233,11 +254,14 @@ footer.clean-footer{
     <div class="price" id="prodPrice"></div>
     <div class="product-rating" aria-label="Customer rating"><span aria-hidden="true">★★★★★</span><small>Customer favourite</small></div>
     <p class="product-short-description">Reliable, quality packaging for cafés, offices and events — selected with practicality and sustainability in mind.</p>
-    <small>(ex VAT)</small>
+    <small>(inc VAT)</small>
+
     <label>Size</label>
-    <select><option>9″ x 6”</option></select>
+    <select><option>8oz (Premium)</option></select>
+
     <label>Units (Pack)</label>
-    <select><option>Pack of 250pcs</option></select>
+    <select><option>Pack of 500pcs</option></select>
+
     <label>Quantity</label>
     <div class="qty-wrap">
       <button class="qty-btn" id="minus">−</button>
@@ -256,31 +280,31 @@ footer.clean-footer{
       <button id="btnAddCart" class="btn-add">🛒 Add to Cart</button>
       <button id="btnAddWish" class="btn-secondary">♡ Add to Wishlist</button>
     </div>
-  </div>
 </section>
 
 <section class="highlights">
-  <h2>Product Overview</h2>
+  <h2>Product Description</h2>
   <div class="features">
-    <div class="feature"><strong>Product:</strong> 9″ × 6″ Bagasse Compartment Box</div>
-    <div class="feature"><strong>Design:</strong> Dual-compartment for portion separation</div>
-    <div class="feature"><strong>Material:</strong> Compostable plant-based bagasse</div>
-    <div class="feature"><strong>Features:</strong> Grease-resistant, sturdy & microwave-safe</div>
-    <div class="feature"><strong>Use:</strong> Ideal for combo meals, rice + curry, etc.</div>
-    <div class="feature"><strong>Packaging:</strong> Pack of 250 boxes</div>
-    <div class="feature"><strong>Delivery:</strong> Fast supply for cafés & restaurants</div>
-    <div class="feature"><strong>Eco Benefit:</strong> Plastic-free disposable packaging</div>
+    <div class="feature"><strong>Product:</strong> 8-oz Chequer Design Triple Wall Ripple Paper Cups (Box of 500)</div>
+    <div class="feature"><strong>Design:</strong> Triple-wall ripple insulation</div>
+    <div class="feature"><strong>Heat:</strong> No sleeve required, stays cool to hold</div>
+    <div class="feature"><strong>Material:</strong> Plant-based, compostable & sustainable</div>
+    <div class="feature"><strong>Eco-Friendly:</strong> Fully biodegradable</div>
+    <div class="feature"><strong>Quality:</strong> Premium chequer pattern finish</div>
+    <div class="feature"><strong>Use:</strong> Hot & cold drinks</div>
+    <div class="feature"><strong>Ideal For:</strong> Cafés, catering, takeaway & events</div>
+    <div class="feature"><strong>Packaging:</strong> Bulk pack of 500</div>
+    <div class="feature"><strong>Eco Benefit:</strong> Reduces plastic waste</div>
   </div>
 </section>
 
 <section class="about">
   <h2>About Us</h2>
-  <p>We are <strong>Sree Works & Trades Ltd</strong>, committed to providing eco-friendly
-  packaging solutions that reduce plastic waste and support sustainable business practices.</p>
+  <p>Sree Works & Trades Ltd — premium eco-friendly paper packaging manufacturer in the UK.</p>
   <div class="about-grid">
-    <div class="about-card"><h3>Origin</h3><p>Made from natural sugarcane fibres</p></div>
-    <div class="about-card"><h3>Mission</h3><p>Empowering businesses with compostable packaging</p></div>
-    <div class="about-card"><h3>Values</h3><p>Quality • Integrity • Sustainability</p></div>
+    <div class="about-card"><h3>Origin</h3><p>Manufactured in the UK</p></div>
+    <div class="about-card"><h3>Focus</h3><p>Sustainability & quality</p></div>
+    <div class="about-card"><h3>Values</h3><p>Responsibility • Trust • Innovation</p></div>
   </div>
 </section>
 
@@ -290,8 +314,8 @@ footer.clean-footer{
 
     <div class="left-contact">
       <div class="contact-grid">
-        <div class="tile"><h4>Business Hours</h4><p>Mon–Fri: 9:00–18:00<br>Sat: 10:00–16:00</p></div>
-        <div class="tile"><h4>Address</h4><p>Unit 26, The Maltings<br>Industrial Estate, Essex, UK</p></div>
+        <div class="tile"><h4>Business Hours</h4><p>Mon–Fri: 9–18<br>Sat: 10–16</p></div>
+        <div class="tile"><h4>Address</h4><p>Unit 26, The Maltings,<br>Essex, UK</p></div>
         <div class="tile"><h4>Email</h4><p><a href="mailto:support@example.com">support@example.com</a></p></div>
         <div class="tile"><h4>Phone</h4><p><a href="tel:+441234567890">+44 1234 567890</a></p></div>
       </div>
@@ -299,9 +323,7 @@ footer.clean-footer{
       <iframe 
         class="map"
         src="https://www.google.com/maps?q=The+Maltings+Industrial+Estate,+Essex,+UK&output=embed"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
+        loading="lazy"></iframe>
     </div>
 
     <form class="contact-form-box" id="contactForm">
@@ -325,30 +347,50 @@ footer.clean-footer{
 <div id="toast" class="toast">Added to cart</div>
 
 <script>
+/* PRODUCT IMAGES */
 const prodImages = [
-  "../images/Bagasse-9x6-Compartment-Takeaway-Box-250.jpg",
-  "../images/Bagasse-9x6-Compartment-Takeaway-Box-250.jpg",
-  "../images/Bagasse-9x6-Compartment-Takeaway-Box-250.jpg"
+  "../../images/8oz-Premium-Ripple-Paper-Cups-500.jpg",
+  "../../images/8oz-Premium-Ripple-Paper-Cups-500.jpg",
+  "../../images/8oz-Premium-Ripple-Paper-Cups-500.jpg"
 ];
 
 const main=document.getElementById('mainImgWrap');
 const thumbs=document.getElementById('thumbs');
 main.innerHTML=`<img src="${prodImages[0]}">`;
 prodImages.forEach((img,i)=>{
-  const t=document.createElement('img');t.src=img;if(i===0)t.classList.add('active');
-  t.onclick=()=>{document.querySelectorAll('.thumbs img').forEach(x=>x.classList.remove('active'));t.classList.add('active');main.innerHTML=`<img src="${img}">`};
+  const t=document.createElement('img');
+  t.src=img;
+  if(i===0)t.classList.add('active');
+  t.onclick=()=>{
+    document.querySelectorAll('.thumbs img').forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+    main.innerHTML=`<img src="${img}">`;
+  };
   thumbs.appendChild(t);
 });
-document.getElementById('prodTitle').textContent="Bagasse 9″ x 6” Compartment Takeaway Box (250)";
-document.getElementById('prodPrice').textContent="£29.99";
+
+/* PRODUCT TEXT */
+document.getElementById('prodTitle').textContent="8oz Premium Ripple Paper Cups (500)";
+document.getElementById('prodPrice').textContent="£27.99";
+
+/* QUANTITY */
 const qty=document.getElementById('qty');
 document.getElementById('minus').onclick=()=>qty.value=Math.max(1,+qty.value-1);
 document.getElementById('plus').onclick=()=>qty.value=+qty.value+1;
+
+/* CART TOAST */
 const toast=document.getElementById('toast');
-function showToast(msg){toast.textContent=msg;toast.style.display='block';setTimeout(()=>toast.style.display='none',1500);}
-document.getElementById('btnAddCart').onclick=()=>showToast(`Added ${qty.value} × Boxes`);
+function showToast(msg){
+  toast.textContent=msg;
+  toast.style.display='block';
+  setTimeout(()=>toast.style.display='none',1500);
+}
+document.getElementById('btnAddCart').onclick=()=>showToast(`Added ${qty.value} × 8oz Premium Cups`);
+
+/* CONTACT FORM */
 document.getElementById('contactForm').addEventListener('submit',e=>{
-  e.preventDefault();document.getElementById('formStatus').textContent="Message sent ✓";
+  e.preventDefault();
+  document.getElementById('formStatus').textContent="Message sent ✓";
   e.target.reset();
 });
 document.getElementById("backBtn").onclick = function(){
@@ -356,20 +398,20 @@ document.getElementById("backBtn").onclick = function(){
 }
 </script>
 <!-- JS files -->
-<script src="../js/cart.js"></script>
-<script src="../js/wishlist.js"></script>
-<script src="../js/product-page.js"></script>
+<script src="../../js/cart.js"></script>
+<script src="../../js/wishlist.js"></script>
+<script src="../../js/product-page.js"></script>
 
 <!-- Page-specific product data -->
 <script>
 setupProductPage({
-  id: 212,
-  name: "Bagasse 9 x 6 Compartment Takeaway Box (250)",
-  price: 29.99,
-  image: "images/Bagasse-9x6-Compartment-Takeaway-Box-250.jpg"
+  id: 205,
+  name: "8oz Premium Ripple Paper Cups (500)",
+  price: 27.99,
+  image: "images/8oz-Premium-Ripple-Paper-Cups-500.jpg"
 });
 </script>
-<script src="../js/site.js" defer></script>
+<script src="../../js/site.js" defer></script>
 
 </body>
 </html>

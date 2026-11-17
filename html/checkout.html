@@ -95,17 +95,17 @@ input, textarea, select {
 }
 
 </style>
-<link rel="stylesheet" href="css/theme.css">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="css/commerce-pages.css">
+<link rel="stylesheet" href="../css/theme.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../css/commerce-pages.css">
 </head>
 
 <body>
 
 <header class="sw-site-header">
   <div class="sw-header-inner">
-    <a class="sw-brand" href="index.html" aria-label="Sree Works home">Sree<span>Works</span></a>
-    <form class="sw-search" action="index.html#products" method="get" role="search">
+    <a class="sw-brand" href="../index.html" aria-label="Sree Works home">Sree<span>Works</span></a>
+    <form class="sw-search" action="../index.html#products" method="get" role="search">
       <input name="q" aria-label="Search products" placeholder="Search eco products..." />
       <button type="submit">Search</button>
     </form>
@@ -116,10 +116,10 @@ input, textarea, select {
   </div>
 </header>
 <nav class="sw-nav" aria-label="Main navigation">
-  <a href="index.html#products">Products</a>
-  <a href="index.html#about">About</a>
-  <a href="index.html#testimonials">Testimonials</a>
-  <a href="index.html#contact">Contact</a>
+  <a href="../index.html#products">Products</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#testimonials">Testimonials</a>
+  <a href="../index.html#contact">Contact</a>
 </nav>
 <div class="sw-promo">🎉 Diwali Offer: Free shipping over £25 + 10% off code GREEN10 <button type="button" class="sw-promo-close" aria-label="Dismiss offer">×</button></div>
 
@@ -150,7 +150,7 @@ input, textarea, select {
   </div>
 </div>
 
-<script src="js/cart.js"></script>
+<script src="../js/cart.js"></script>
 <script>
 const cart = getCart();
 let total = 0;
@@ -175,15 +175,15 @@ document.getElementById("checkoutForm").addEventListener("submit", function(even
   event.preventDefault();
   if (cart.length === 0) {
     alert("Your cart is empty. Add a product before checkout.");
-    window.location.href = "index.html";
+    window.location.href = "../index.html";
     return;
   }
   alert("Demo complete. No order was submitted and no payment was processed.");
   localStorage.removeItem("cart");
-  window.location.href = "index.html";
+  window.location.href = "../index.html";
 });
 </script>
 
-<script src="js/site.js" defer></script>
+<script src="../js/site.js" defer></script>
 </body>
 </html>

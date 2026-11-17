@@ -23,10 +23,10 @@
     </div>
 
     <div class="header-icons">
-      <a href="wishlist.html" class="icon-btn">
+      <a href="html/wishlist.html" class="icon-btn">
       ♡ Wishlist <span class="badge" id="wishlistCount">0</span>
       </a>
-      <a href="cart.html" class="icon-btn">
+      <a href="html/cart.html" class="icon-btn">
     🛒 Cart <span class="badge" id="cartCount">0</span>
       </a>
     </div>
@@ -55,7 +55,7 @@
       <div><h2>🌱 Sustainable Supplies</h2><p>Eco-friendly choices for every business</p><a class="hero-cta" href="#products">Shop Now <span aria-hidden="true">→</span></a></div>
     </div>
     <div class="slide" style="background-image:url('images/Bagasse-7x5-Clamshell-Takeaway-Box-250.jpg');">
-      <div><h2>☕ Compostable Ripple Cups</h2><p>Smart, stylish packaging for cafés, offices and events</p><a class="hero-cta" href="products/product1.html">Explore Cups <span aria-hidden="true">→</span></a></div>
+      <div><h2>☕ Compostable Ripple Cups</h2><p>Smart, stylish packaging for cafés, offices and events</p><a class="hero-cta" href="html/products/product1.html">Explore Cups <span aria-hidden="true">→</span></a></div>
     </div>
     <div class="slide" style="background-image:url('images/8oz-Premium-Ripple-Paper-Cups-500.jpg');">
       <div><h2>🌿 Better Packaging Choices</h2><p>Thoughtful alternatives for a lighter footprint</p><a class="hero-cta" href="#products">Discover Products <span aria-hidden="true">→</span></a></div>
@@ -1011,7 +1011,7 @@ grid.addEventListener('click', e => {
   if (moreBtn) {
     const id = Number(moreBtn.dataset.id);
     const pageNumber = id - 200;   // 201 → product1.html
-    window.location.href = `./products/product${pageNumber}.html`;
+    window.location.href = `./html/products/product${pageNumber}.html`;
     return;
   }
 
