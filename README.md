@@ -152,7 +152,7 @@ A GitHub Actions workflow is included at `.github/workflows/pages.yml`. It valid
 4. Open the **Actions** tab and wait for the workflow to finish successfully.
 5. Open the published URL shown in the workflow run or **Settings → Pages**.
 
-For a repository named `sree-works`, the URL format is `https://YOUR-USERNAME.github.io/sree-works/`. Replace `YOUR-USERNAME` with your GitHub username. The URL becomes available after deployment succeeds.
+This repository is published at <https://saikiran0078.github.io/sree-works/>. A copy in another account is published at that account's own GitHub Pages address after deployment succeeds.
 
 ## ⚠️ Current limitations
 
